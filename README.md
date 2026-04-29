@@ -36,12 +36,13 @@ Before analysis, the dataset was cleaned and transformed to improve consistency 
 The cleaning process included:
 
 * Inspecting tables and understanding the dataset structure
-* Handling missing values appropriately
-* Checking for duplicate records
+* Schema integration and merging
+* Checking for duplicate record
+* Handling missing values and null
 * Standardizing datetime columns using `STR_TO_DATE()`
-* Validating data consistency across tables
-* Creating cleaned analytical tables for easier querying
-* Preserving meaningful NULL values where necessary
+* Text standardization (City & States)
+* Removing logical error: Delivery cannot be before purchase date
+* Creating some metrics
 
 The goal was to make the dataset analysis-ready while maintaining the integrity of the original business data.
 
