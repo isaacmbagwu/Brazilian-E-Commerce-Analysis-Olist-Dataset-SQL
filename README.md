@@ -167,9 +167,13 @@ Through this project, I strengthened my skills in:
 
 ---
 
-# 📌 Dataset Source
+# 📂 Project Files
+Due to file size limitations on GitHub, the full project files are hosted on Google Drive.
 
-Dataset: Olist Brazilian E-Commerce Public Dataset
+You can access them here:
+
+🔗 Google Drive Folder:
+View Project Files
 
 ---
 
