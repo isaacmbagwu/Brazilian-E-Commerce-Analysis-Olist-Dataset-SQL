@@ -172,8 +172,8 @@ Due to file size limitations on GitHub, the full project files are hosted on Goo
 
 You can access them here:
 
-🔗 Google Drive Folder:
-View Project Files
+# 🔗 **Google Drive Folder:**  
+[View Project Files](https://drive.google.com/drive/folders/1GVAGyN3oB7OnwjeHY7sCRB3JWh07borG)
 
 ---
 
